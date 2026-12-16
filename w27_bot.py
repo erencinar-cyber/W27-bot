@@ -91,7 +91,7 @@ def yurt_kontrol():
         if len(yeni_imzalar) > 0:
             for imza in yeni_imzalar:
                 oda_detayi = benzersiz_odalar[imza]
-                mesaj_gonder(f"🚨 [{saat_str}] DİKKAT! W27 Yurdunda YENİ BOŞ ODA!\n\nİlan Detayları:\n{oda_detayi}\n\n🔗 Hemen başvur: {W27_URL}")
+                mesaj_gonder(f"🚨 [{saat_str}] W27 Boş Oda!\n{oda_detayi}\n\n🔗 Hemen başvur: {W27_URL}")
             
             with open(HAFIZA_DOSYASI, "w", encoding="utf-8") as f:
                 for imza in benzersiz_odalar.keys():
